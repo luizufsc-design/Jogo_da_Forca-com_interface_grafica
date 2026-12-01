@@ -1,4 +1,4 @@
-# Jogo da Forca
+# Jogo da Forca (hangman)
 
 Jogo clássico em Python com interface gráfica, teclado virtual e palavras lidas de
 `palavras.txt`. O projeto foi organizado em módulos para deixar a lógica testável
