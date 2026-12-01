@@ -1,4 +1,4 @@
-# Jogo da Forca — Tarefa 03 (INE5201)
+# Jogo da Forca
 
 Jogo clássico em Python com interface gráfica, teclado virtual e palavras lidas de
 `palavras.txt`. O projeto foi organizado em módulos para deixar a lógica testável
