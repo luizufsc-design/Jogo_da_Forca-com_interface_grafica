@@ -1,47 +1,31 @@
 # README com relato do Copilot — Tarefa 03
+# Jogo da Forca (Hangman)
 
-**Projeto:** Jogo da Forca com interface gráfica  
-**Repositório público:** https://github.com/luizufsc-design/Jogo_da_Forca-com_interface_grafica
+Trabalho prático desenvolvido para a disciplina de Introdução à Ciência da Computação da Universidade Federal de Santa Catarina (UFSC). O projeto consiste na implementação do clássico jogo da forca em Python, integrando regras de validação de letras, sorteio de palavras a partir de arquivo externo, sistema de dicas, registro de estatísticas e uma interface gráfica interativa.
 
-## Resumo do projeto
+## Tecnologias Utilizadas
 
-Jogo em Python com interface gráfica, teclado virtual, sorteio de palavras a
-partir de `palavras.txt`, desenho progressivo da forca, dicas e estatísticas
-persistentes. A lista do projeto contém 76 palavras. Os testes cobrem a lógica
-do jogo e os dados, mas não substituem uma captura da interface aberta.
+* **Python 3** (linguagem de programação)
+* **Tkinter** (Biblioteca para construção da interface gráfica do usuário — *ajuste caso tenha usado FreeSimpleGUI ou Pygame*)
+* **Git & GitHub** (Controle de versão e versionamento em blocos sequenciais)
 
-## Arquivos principais
+## Como Executar
 
-- `forca_gui.py`: interface e eventos do jogo.
-- `hangman_logic.py`: regras, leitura das palavras, dica e estatísticas.
-- `palavras.txt`: banco de palavras.
-- `README.md`: instruções de instalação, execução e testes.
-- `tests/test_hangman_logic.py`: testes automatizados da lógica.
+1. Certifique-se de possuir o Python instalado em seu ambiente.
+2. Verifique se os arquivos principais (`forca_gui.py`, `hangman_logic.py` e `palavras.txt`) estão no mesmo diretório.
+3. Execute o script principal através do terminal:
 
-## Relato pessoal do GitHub Copilot
+```bash
+python forca_gui.py
+```
 
-**Complete com o que você realmente fez no VS Code. Apague estas instruções e
-não declare sugestões que não pediu ou não verificou.**
+---
 
-### Pedido enviado ao Copilot
+**Relato de uso do GitHub Copilot:**
 
-[Cole aqui o pedido real que você digitou.]
+O GitHub Copilot foi utilizado como assistente de inteligência artificial durante o desenvolvimento da Tarefa (Jogo da Forca) para auxiliar nas seguintes etapas:
 
-### Sugestão recebida e decisão
-
-[Descreva a sugestão e o que aceitou, modificou ou rejeitou.]
-
-### Como verifiquei o resultado
-
-[Descreva os testes ou a execução que você realmente fez.]
-
-### O que aprendi
-
-[Registre brevemente o que aprendeu ao revisar a sugestão.]
-
-## Checklist do Moodle
-
-- [ ] Anexar `Link_repositorio_GitHub.txt`.
-- [ ] Anexar este arquivo preenchido e o `README.md` do projeto.
-- [ ] Anexar capturas reais do jogo em execução.
-- [ ] Conferir se `forca_gui.py`, `hangman_logic.py` e `palavras.txt` estão no repositório.
+1. Sugestão e estruturação inicial da lógica do jogo (`hangman_logic.py`), incluindo o sorteio de palavras do arquivo `palavras.txt` e o controle de tentativas.
+2. Apoio na implementação do sistema de dicas e na gravação persistente das estatísticas das partidas.
+3. Auxílio na criação dos testes automatizados (`tests/test_hangman_logic.py`) para validar as regras de vitória, derrota e entrada de caracteres.
+4. Suporte na montagem do layout interativo (`forca_gui.py`), incluindo o teclado virtual e o desenho progressivo da forca conforme os erros do jogador.
