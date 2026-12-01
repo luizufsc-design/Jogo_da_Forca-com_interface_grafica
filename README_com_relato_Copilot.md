@@ -1,4 +1,4 @@
-# README com relato do Copilot — Tarefa 03
+# README com relato do Copilot
 # Jogo da Forca (Hangman)
 
 Trabalho prático desenvolvido para a disciplina de Introdução à Ciência da Computação da Universidade Federal de Santa Catarina (UFSC). O projeto consiste na implementação do clássico jogo da forca em Python, integrando regras de validação de letras, sorteio de palavras a partir de arquivo externo, sistema de dicas, registro de estatísticas e uma interface gráfica interativa.
